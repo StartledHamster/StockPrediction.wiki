@@ -5,3 +5,5 @@ Welcome to the StockPrediction wiki!
 * [TASK 2 REPORT.pdf](https://github.com/user-attachments/files/16740416/TASK.2.REPORT.pdf)
 
 * [TASK 3 REPORT.pdf](https://github.com/user-attachments/files/16829010/TASK.3.REPORT.pdf)
+
+* [TASK 4 REPORT.pdf](https://github.com/user-attachments/files/17073640/TASK.4.REPORT.pdf)
